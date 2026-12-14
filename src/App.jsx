@@ -508,6 +508,7 @@ function App() {
         <footer className="main-footer">
           <p>© 2026 WordWise. Discover the power of words.</p>
           <p>Powered by Free Dictionary API</p>
+         <p> Built by Abass Abdulateef</p>
         </footer>
 
       </main>
